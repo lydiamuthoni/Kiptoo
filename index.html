@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCash Loans - Live Life the EcoCash Way</title>
+    <style>
+        :root {
+            --ecocash-blue: #0056b3;
+            --ecocash-light-blue: #00adef;
+            --bg-gradient: linear-gradient(135deg, #0056b3 0%, #002d5d 100%);
+            --text-main: #333;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f9;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--white);
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid var(--ecocash-light-blue);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: var(--ecocash-blue);
+            display: flex;
+            align-items: center;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--ecocash-light-blue);
+        }
+
+        .hero {
+            background: var(--bg-gradient);
+            color: var(--white);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .badge {
+            background: rgba(0, 173, 239, 0.2);
+            color: #ffffff;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--ecocash-light-blue);
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero h1 i {
+            color: var(--ecocash-light-blue);
+            font-style: normal;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 25px;
+        }
+
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.85rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .loan-section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            color: var(--ecocash-blue);
+            font-size: 1.8rem;
+            text-transform: uppercase;
+        }
+
+        .section-title p {
+            color: #666;
+        }
+
+        .loan-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 1px solid #e1e8ed;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .loan-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--ecocash-light-blue);
+            box-shadow: 0 6px 15px rgba(0,86,179,0.1);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: var(--ecocash-light-blue);
+            color: white;
+            padding: 2px 12px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        .amount-label {
+            font-size: 0.8rem;
+            color: #888;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .amount-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--ecocash-blue);
+            margin-bottom: 10px;
+        }
+
+        .apply-btn {
+            color: var(--ecocash-light-blue);
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* Color accents for cards */
+        .card-100 { border-left: 5px solid #00adef; }
+        .card-500 { border-left: 5px solid #0056b3; }
+        .card-1000 { border-left: 5px solid #28a745; }
+        .card-2500 { border-left: 5px solid #6f42c1; }
+        .card-5000 { border-left: 5px solid #002d5d; }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #777;
+            font-size: 0.8rem;
+            background: #fff;
+            border-top: 1px solid #eee;
+        }
+
+        .footer-logo {
+            font-weight: bold;
+            color: #aaa;
+            margin-bottom: 10px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Eco<span>Cash</span> Loans</div>
+    </header>
+
+    <section class="hero">
+        <div class="badge">⚡ Instant Approval in 3 Minutes</div>
+        <h1>Your loan, <i>delivered</i> straight to your wallet.</h1>
+        <p>Access quick funds from $100 up to $5,000. No paperwork, no queues. Secure and reliable financing for you.</p>
+        
+        <div class="hero-features">
+            <div class="feature-item">✔ Same-day Disbursement</div>
+            <div class="feature-item">🛡 Secure & Encrypted</div>
+            <div class="feature-item">📉 Competitive Rates</div>
+        </div>
+    </section>
+
+    <section class="loan-section">
+        <div class="section-title">
+            <p style="color: var(--ecocash-light-blue); font-weight: bold; font-size: 0.8rem; letter-spacing: 1px;">SELECT YOUR AMOUNT</p>
+            <h2>Loan Packages</h2>
+            <p>Flexible options designed to suit your financial needs.</p>
+        </div>
+
+        <div class="loan-card card-100" onclick="selectLoan(100)">
+            <div class="amount-label">Amount</div>
+            <div class="amount-value">$100 USD</div>
+            <div class="apply-btn">Apply Now →</div>
+        </div>
+
+        <div class="loan-card card-500" onclick="selectLoan(500)">
+            <div class="amount-label">Amount</div>
+            <div class="amount-value">$500 USD</div>
+            <div class="apply-btn">Apply Now →</div>
+        </div>
+
+        <div class="loan-card card-1000" onclick="selectLoan(1000)">
+            <div class="popular-badge">MOST POPULAR</div>
+            <div class="amount-label">Amount</div>
+            <div class="amount-value">$1,000 USD</div>
+            <div class="apply-btn">Apply Now →</div>
+        </div>
+
+        <div class="loan-card card-2500" onclick="selectLoan(2500)">
+            <div class="amount-label">Amount</div>
+            <div class="amount-value">$2,500 USD</div>
+            <div class="apply-btn">Apply Now →</div>
+        </div>
+
+        <div class="loan-card card-5000" onclick="selectLoan(5000)">
+            <div class="amount-label">Amount</div>
+            <div class="amount-value">$5,000 USD</div>
+            <div class="apply-btn">Apply Now →</div>
+        </div>
+    </section>
+
+    <footer>
+        <span class="footer-logo">EcoCash</span>
+        <p>© 2026 EcoCash Holdings · Harare, Zimbabwe</p>
+        <p>Regulated by the Reserve Bank of Zimbabwe</p>
+    </footer>
+
+    <script>
+        function selectLoan(amount) {
+            localStorage.setItem('selectedLoanAmount', amount);
+            // Redirects to the detail filling page
+            window.location.href = 'detail-fill.html';
+        }
+    </script>
+</body>
+</html>
